@@ -1,0 +1,27 @@
+{
+  "name": "drop",
+  "version": "1.0.0",
+  "description": "Self-hosted static file and site publishing on one Cloudflare Worker, built for agents",
+  "scripts": {
+    "test": "node --test test.js",
+    "dev": "wrangler dev --config wrangler.template.json --env local",
+    "configure": "node configure.js",
+    "predeploy": "node configure.js",
+    "deploy": "wrangler deploy --env=\"\"",
+    "setup-domain": "node setup-domain.js"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "miniflare": "^4.20260730.0",
+    "prettier": "^3.10.2",
+    "wrangler": "^4.171.0"
+  },
+  "type": "module",
+  "bin": {
+    "drop": "cli.js"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  }
+}

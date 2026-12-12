@@ -1,0 +1,27 @@
+{
+  "name": "drop",
+  "main": "worker.js",
+  "compatibility_date": "2026-06-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "vars": {
+    "MANAGE_DOMAINS": "true",
+    "DOMAIN": "",
+    "ACCOUNT_ID": "",
+    "ZONE_ID": "",
+    "WORKER_NAME": "drop"
+  },
+  "durable_objects": {
+    "bindings": [{ "name": "STORE", "class_name": "Drop" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Drop"] }],
+  "env": {
+    "local": {
+      "durable_objects": {
+        "bindings": [{ "name": "STORE", "class_name": "Drop" }]
+      },
+      "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Drop"] }],
+      "vars": { "MANAGE_DOMAINS": "false" }
+    }
+  }
+}

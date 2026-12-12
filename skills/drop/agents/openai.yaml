@@ -1,0 +1,4 @@
+interface:
+  display_name: "Drop"
+  short_description: "Publish a static artifact to your Drop instance"
+  default_prompt: "Use $drop to publish this artifact as a password-protected preview."
